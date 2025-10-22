@@ -1,0 +1,18 @@
+name: test_env_climate_index_collection
+channels:
+  - conda-forge
+dependencies:
+  - python=3.7
+  ############## These will have to be adjusted to your specific project
+  - click
+  - dask
+  - numpy
+  - netcdf4
+  - scipy
+  - xarray
+  ##############
+  - pytest
+  - pip:
+      - codecov
+      - pytest-cov
+      - coverage[toml]
